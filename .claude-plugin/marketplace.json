@@ -1,0 +1,14 @@
+{
+  "name": "schedsift-marketplace",
+  "description": "Marketplace for schedsift, which reads Go schedtrace and gctrace output and reports CPU, thread and GC trouble",
+  "owner": {
+    "name": "Giulliano Macedo"
+  },
+  "plugins": [
+    {
+      "name": "schedsift",
+      "source": "./plugin",
+      "description": "Read GODEBUG=schedtrace,gctrace output from a Go program and report CPU saturation, GOMAXPROCS above a CPU limit, OS threads piling up, GC CPU cost, a heap at GOMEMLIMIT, live heap growth and long GC pauses."
+    }
+  ]
+}

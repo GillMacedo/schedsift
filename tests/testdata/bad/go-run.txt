@@ -1,0 +1,592 @@
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 3 ]
+# internal/unsafeheader
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# internal/goarch
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 0 3 ]
+# internal/byteorder
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/coverage/rtcov
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/cpu
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 2 1 ]
+# internal/cpu
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/cpu
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=5 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 3 ]
+# internal/cpu
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# internal/godebugs
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 2 ] schedticks=[ 1 0 0 3 ]
+# internal/goexperiment
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# internal/goos
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/profilerecord
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 1 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# internal/chacha8rand
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 1 ] schedticks=[ 0 0 0 3 ]
+# internal/chacha8rand
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 2 ] schedticks=[ 1 0 0 3 ]
+# internal/chacha8rand
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 3 3 ]
+# internal/bytealg
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 3 ]
+# internal/bytealg
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# internal/bytealg
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 3 0 0 0 ]
+# internal/bytealg
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# internal/bytealg
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 2 3 ]
+# internal/bytealg
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 3 0 0 0 ]
+SCHED 201ms: gomaxprocs=4 idleprocs=2 threads=10 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 318 202 218 181 ]
+# internal/runtime/syscall/linux
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# internal/runtime/syscall/linux
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/runtime/syscall/linux
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 1 ] schedticks=[ 0 0 0 3 ]
+# math/bits
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# internal/runtime/atomic
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=5 spinningthreads=0 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# internal/runtime/atomic
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/runtime/atomic
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 3 ]
+# internal/runtime/gc
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 1 ] schedticks=[ 1 0 0 3 ]
+# internal/runtime/exithook
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# internal/abi
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 3 ]
+# internal/abi
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 0 2 ]
+# internal/abi
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# internal/asan
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 2 0 0 0 ] schedticks=[ 2 0 0 0 ]
+# internal/msan
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# internal/race
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/runtime/math
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/runtime/sys
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=5 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 0 3 ]
+# internal/runtime/sys
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# internal/runtime/sys
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# internal/runtime/pprof/label
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# internal/runtime/gc/scan
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 3 0 0 2 ]
+# internal/stringslite
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/strconv
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# internal/trace/tracev2
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 2 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# internal/synctest
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# internal/runtime/cgroup
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# sync/atomic
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# sync/atomic
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# sync/atomic
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 0 1 ]
+# unicode/utf8
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/sync
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# crypto/internal/fips140/alias
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 3 0 0 1 ]
+# crypto/internal/fips140deps/byteorder
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 3 0 2 1 ]
+# internal/runtime/maps
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# internal/runtime/maps
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 1 3 ]
+# internal/runtime/maps
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# crypto/internal/fips140deps/cpu
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 2 1 ]
+# crypto/internal/constanttime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 2 2 ]
+# crypto/internal/fips140deps/time
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=5 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 0 2 ]
+# cmp
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 2 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# crypto/internal/fips140/subtle
+SCHED 
+# crypto/internal/fips140/subtle
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 2 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# crypto/internal/fips140/subtle
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# crypto/subtle
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# unicode
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 2 0 0 1 ]
+# crypto/internal/boring/sig
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 1 0 0 3 ]
+# crypto/internal/boring/sig
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=4 spinningthreads=0 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 1 2 ]
+# encoding
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+SCHED 402ms: gomaxprocs=4 idleprocs=2 threads=10 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=1 [ 0 0 0 0 ] schedticks=[ 455 252 287 227 ]
+# internal/nettrace
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 3 0 0 0 ]
+# container/list
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 1 ] schedticks=[ 1 0 0 3 ]
+# unicode/utf16
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 2 3 ]
+# vendor/golang.org/x/crypto/cryptobyte/asn1
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 3 ]
+# vendor/golang.org/x/crypto/internal/alias
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 2 0 2 3 ]
+# log/internal
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# math
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 0 3 ]
+# math
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 1 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# math
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# math
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+SCHED 609ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=7 runqueue=0 [ 0 0 0 0 ] schedticks=[ 460 264 293 233 ]
+SCHED 819ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=7 runqueue=0 [ 0 0 0 0 ] schedticks=[ 461 264 293 233 ]
+SCHED 1023ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=7 runqueue=0 [ 0 0 0 0 ] schedticks=[ 462 264 293 233 ]
+SCHED 1225ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=7 runqueue=0 [ 0 0 0 0 ] schedticks=[ 463 264 293 233 ]
+SCHED 1427ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=7 runqueue=0 [ 0 0 0 0 ] schedticks=[ 465 264 293 233 ]
+SCHED 1631ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=7 runqueue=0 [ 0 0 0 0 ] schedticks=[ 465 265 293 233 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 1 0 0 3 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+SCHED 208ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=1 [ 0 0 0 0 ] schedticks=[ 15 14 13 17 ]
+SCHED 414ms: gomaxprocs=4 idleprocs=3 threads=6 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 26 23 26 33 ]
+SCHED 615ms: gomaxprocs=4 idleprocs=3 threads=6 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 41 37 32 39 ]
+SCHED 828ms: gomaxprocs=4 idleprocs=0 threads=6 spinningthreads=0 needspinning=1 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 55 1014 40 55 ]
+SCHED 1028ms: gomaxprocs=4 idleprocs=0 threads=6 spinningthreads=0 needspinning=1 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 73 2893 53 71 ]
+SCHED 1235ms: gomaxprocs=4 idleprocs=0 threads=6 spinningthreads=0 needspinning=1 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 85 2914 2249 86 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 3 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 1 ] schedticks=[ 0 0 0 3 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 2 4 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 3 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# iter
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# weak
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# maps
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 1 ] schedticks=[ 1 0 1 3 ]
+# slices
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 5 0 0 0 ]
+# internal/reflectlite
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 3 0 0 0 ]
+# internal/reflectlite
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=2 spinningthreads=0 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# internal/reflectlite
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# sync
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/testlog
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 1 2 ]
+SCHED 1831# errors
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+ms: gomaxprocs=4 idleprocs=1 threads=10 spinningthreads=1 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 489 297 306 244 ]
+# internal/bisect
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# internal/singleflight
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 0 0 ]
+# sort
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=6 spinningthreads=2 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 2 ] schedticks=[ 1 0 0 3 ]
+# io
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# strconv
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 1 1 ]
+# crypto/internal/entropy/v1.0.0
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 2 3 ]
+# hash
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 2 0 0 0 ] schedticks=[ 1 0 0 3 ]
+# internal/godebug
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# crypto
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/oserror
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=6 spinningthreads=2 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 0 3 ]
+# crypto/internal/fips140deps/godebug
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 0 2 ]
+# bytes
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# path
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 2 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# strings
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 2 3 ]
+# crypto/internal/fips140
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# crypto/internal/impl
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# crypto/internal/fips140/sha256
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# crypto/internal/fips140/sha256
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# crypto/internal/fips140/sha256
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 1 0 0 2 ]
+SCHED 2032ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 512 318 402 272 ]
+# vendor/golang.org/x/net/dns/dnsmessage
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 1 ] schedticks=[ 1 0 0 3 ]
+# crypto/internal/fips140/sha3
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# crypto/internal/fips140/sha3
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 1 0 0 0 ] schedticks=[ 1 0 0 0 ]
+# crypto/internal/fips140/sha3
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 2 0 0 3 ]
+# crypto/internal/fips140/sha512
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 1 0 0 3 ]
+# crypto/internal/fips140/sha512
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# crypto/internal/fips140/sha512
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# syscall
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 1 0 0 0 ] schedticks=[ 1 0 0 0 ]
+SCHED 210ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=0 needspinning=0 idlethreads=2 runqueue=1 [ 0 0 0 0 ] schedticks=[ 13 28 9 20 ]
+# unique
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 3 0 0 2 ]
+# crypto/internal/fips140/hmac
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# internal/syscall/unix
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/syscall/execenv
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# crypto/internal/fips140/check
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 2 2 ]
+# crypto/fips140
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+SCHED 2233ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 528 329 447 284 ]
+# crypto/internal/fips140/aes
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=5 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 3 ]
+# crypto/internal/fips140/aes
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 13 0 0 2 ]
+# crypto/internal/fips140/aes
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# crypto/internal/fips140/aes
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 0 0 ]
+# runtime/cgo
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 2 ] schedticks=[ 0 0 0 3 ]
+SCHED 2492ms: gomaxprocs=4 idleprocs=2 threads=10 spinningthreads=1 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 537 329 531 292 ]
+# time
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 2 0 0 0 ] schedticks=[ 2 0 0 0 ]
+SCHED 209ms: gomaxprocs=4 idleprocs=0 threads=5 spinningthreads=0 needspinning=1 idlethreads=0 runqueue=1 [ 0 0 0 0 ] schedticks=[ 19 5 6 12 ]
+# net/netip
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+SCHED 201ms: gomaxprocs=4 idleprocs=0 threads=5 spinningthreads=0 needspinning=1 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 11 2 3 6 ]
+# reflect
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 2 0 0 0 ] schedticks=[ 1 0 0 0 ]
+# reflect
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 3 0 0 1 ]
+SCHED 208ms: gomaxprocs=4 idleprocs=0 threads=5 spinningthreads=0 needspinning=1 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 5 6 11 7 ]
+SCHED 458ms: gomaxprocs=4 idleprocs=0 threads=6 spinningthreads=0 needspinning=1 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 18 20 21 15 ]
+# reflect
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# io/fs
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/fmtsort
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# context
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 2 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# internal/filepathlite
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# internal/poll
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 0 0 0 0 ]
+SCHED 2693ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 563 345 551 331 ]
+# bufio
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# hash/crc32
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 1 ] schedticks=[ 1 0 0 3 ]
+# hash/crc32
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=6 spinningthreads=2 needspinning=0 idlethreads=2 runqueue=0 [ 6 0 0 0 ] schedticks=[ 7 0 1 1 ]
+# hash/crc32
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=6 spinningthreads=2 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 3 0 0 1 ]
+# os
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=5 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 3 1 ]
+SCHED 200ms: gomaxprocs=4 idleprocs=2 threads=6 spinningthreads=1 needspinning=0 idlethreads=3 runqueue=1 [ 0 0 0 0 ] schedticks=[ 14 11 23 506 ]
+# encoding/binary
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 3 0 0 1 ]
+# runtime/cgo
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 2 0 0 0 ] schedticks=[ 1 0 0 0 ]
+# runtime/cgo
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# crypto/internal/sysrand
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+SCHED 2894ms: gomaxprocs=4 idleprocs=2 threads=10 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 583 359 621 353 ]
+# crypto/internal/fips140/drbg
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# crypto/internal/fips140/aes/gcm
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 1 ] schedticks=[ 1 0 0 3 ]
+# crypto/internal/fips140/aes/gcm
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 3 0 0 1 ]
+# crypto/internal/fips140/aes/gcm
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 1 1 ]
+# crypto/internal/fips140only
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 2 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# crypto/internal/fips140/nistec/fiat
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 0 ]
+SCHED 208ms: gomaxprocs=4 idleprocs=0 threads=5 spinningthreads=0 needspinning=1 idlethreads=0 runqueue=2 [ 0 0 0 0 ] schedticks=[ 15 9 7 6 ]
+# fmt
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+SCHED 3094ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 587 368 625 361 ]
+# crypto/cipher
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# crypto/internal/boring
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# crypto/sha256
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=1 [ 0 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# flag
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# net
+SCHED 0ms: gomaxprocs=4 idleprocs=0 threads=5 spinningthreads=0 needspinning=1 idlethreads=0 runqueue=0 [ 0 0 2 0 ] schedticks=[ 1 1 1 3 ]
+SCHED 200ms: gomaxprocs=4 idleprocs=4 threads=9 spinningthreads=0 needspinning=0 idlethreads=6 runqueue=0 [ 0 0 0 0 ] schedticks=[ 90 40 64 57 ]
+# crypto/aes
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 0 0 ]
+# crypto/des
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 2 0 0 3 ]
+# compress/flate
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# crypto/internal/fips140/edwards25519/field
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# compress/gzip
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# math/rand/v2
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 2 1 ]
+# crypto/internal/randutil
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 6 0 0 0 ]
+# math/rand
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+SCHED 3295ms: gomaxprocs=4 idleprocs=2 threads=10 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 609 385 646 387 ]
+# crypto/internal/rand
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# crypto/internal/fips140/bigmod
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 2 ] schedticks=[ 1 0 0 3 ]
+# crypto/internal/fips140/bigmod
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# crypto/internal/fips140cache
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# crypto/sha3
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=5 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 3 ]
+# crypto/internal/fips140hash
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 2 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# crypto/internal/fips140/nistec
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# crypto/internal/fips140/nistec
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 0 ]
+SCHED 202ms: gomaxprocs=4 idleprocs=0 threads=5 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=1 [ 0 0 0 0 ] schedticks=[ 14 7 8 32 ]
+# crypto/internal/fips140/nistec
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 2 0 0 3 ]
+# crypto/sha512
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=3 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# crypto/internal/fips140/ecdh
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 2 1 ]
+SCHED 3495ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 615 398 660 401 ]
+# crypto/internal/fips140/ecdsa
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 0 0 ]
+# internal/saferio
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 1 2 3 ]
+# crypto/ecdh
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 1 0 0 0 ]
+# crypto/internal/fips140/hkdf
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=4 spinningthreads=0 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 5 0 1 2 ]
+# math/big
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=5 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 2 1 ]
+# math/big
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 2 1 ]
+SCHED 206ms: gomaxprocs=4 idleprocs=0 threads=5 spinningthreads=0 needspinning=1 idlethreads=0 runqueue=1 [ 0 0 0 0 ] schedticks=[ 15 15 15 13 ]
+# math/big
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 2 2 ]
+# crypto/hkdf
+SCHED 0ms: gomaxprocs=4 idleprocs=0 threads=6 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 0 ]
+# crypto/internal/boring/bbig
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# crypto/internal/fips140/edwards25519
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 0 3 ]
+SCHED 3696ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 618 408 675 416 ]
+# crypto/elliptic
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# crypto/internal/fips140/ed25519
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 2 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# crypto/rand
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=6 spinningthreads=2 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 0 3 ]
+# crypto/hmac
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 3 0 0 1 ]
+# encoding/asn1
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 3 3 ]
+# crypto/ed25519
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 2 0 0 0 ]
+# crypto/internal/fips140/mlkem
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# crypto/mlkem
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# net
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=3 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 0 0 ]
+SCHED 257ms: gomaxprocs=4 idleprocs=0 threads=5 spinningthreads=0 needspinning=1 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 15 18 25 16 ]
+SCHED 467ms: gomaxprocs=4 idleprocs=0 threads=5 spinningthreads=0 needspinning=1 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 735 27 39 25 ]
+SCHED 3896# vendor/golang.org/x/crypto/chacha20
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# vendor/golang.org/x/crypto/chacha20
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# vendor/golang.org/x/crypto/chacha20
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 1 1 ]
+ms: gomaxprocs=4 idleprocs=1 threads=10 spinningthreads=1 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 620 417 688 428 ]
+# crypto/internal/fips140/tls12
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 2 3 ]
+# vendor/golang.org/x/crypto/cryptobyte
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 2 3 ]
+# vendor/golang.org/x/crypto/internal/poly1305
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=3 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# crypto/internal/fips140/tls13
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# crypto/md5
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 1 0 0 0 ] schedticks=[ 0 0 0 1 ]
+# crypto/md5
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 3 ]
+# crypto/md5
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 1 1 ]
+# vendor/golang.org/x/crypto/chacha20poly1305
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 3 3 ]
+# crypto/rc4
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 2 0 0 0 ] schedticks=[ 3 0 0 1 ]
+# crypto/internal/fips140/mldsa
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# crypto/hpke
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# crypto/mldsa
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 1 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# crypto/sha1
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 2 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# crypto/sha1
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 2 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# crypto/sha1
+SCHED 0ms: gomaxprocs=4 idleprocs=0 threads=5 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 1 0 ]
+# crypto/tls/internal/fips140tls
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 2 0 0 0 ] schedticks=[ 1 0 0 0 ]
+# crypto/internal/fips140/rsa
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 3 0 0 1 ]
+SCHED 4097ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 650 469 707 445 ]
+# crypto/dsa
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# encoding/hex
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# crypto/ecdsa
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# encoding/base64
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# crypto/x509/pkix
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# crypto/rsa
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 2 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# encoding/pem
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# vendor/golang.org/x/text/transform
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# path/filepath
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 2 2 ]
+# net/url
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 2 1 ]
+# log
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=2 spinningthreads=0 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# net/textproto
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 1 2 ]
+# vendor/golang.org/x/text/unicode/bidi
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+SCHED 4298ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 666 479 723 456 ]
+# vendor/golang.org/x/text/secure/bidirule
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 2 0 0 0 ] schedticks=[ 1 0 0 0 ]
+# mime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 1 ] schedticks=[ 1 0 0 3 ]
+# mime/quotedprintable
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=6 spinningthreads=2 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 1 2 ]
+# vendor/golang.org/x/text/unicode/norm
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# net/http/internal
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# net/http/internal/ascii
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 3 0 0 0 ]
+# mime/multipart
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 2 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# net/http/internal/httpsfv
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 2 0 0 0 ] schedticks=[ 3 0 0 1 ]
+# vendor/golang.org/x/net/http2/hpack
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 3 ]
+SCHED 4501ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=6 runqueue=0 [ 0 0 0 0 ] schedticks=[ 678 489 772 466 ]
+# vendor/golang.org/x/net/idna
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 2 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# vendor/golang.org/x/net/http/httpguts
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 0 1 ]
+# vendor/golang.org/x/net/http/httpproxy
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 2 0 0 0 ] schedticks=[ 3 0 0 1 ]
+# crypto/x509
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=0 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 2 ]
+SCHED 207ms: gomaxprocs=4 idleprocs=0 threads=5 spinningthreads=0 needspinning=1 idlethreads=0 runqueue=1 [ 0 0 0 0 ] schedticks=[ 21 10 8 17 ]
+SCHED 4706ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=7 runqueue=0 [ 0 0 0 0 ] schedticks=[ 682 490 775 469 ]
+# crypto/tls
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+SCHED 208ms: gomaxprocs=4 idleprocs=0 threads=5 spinningthreads=0 needspinning=1 idlethreads=0 runqueue=2 [ 0 0 0 0 ] schedticks=[ 18 13 21 21 ]
+SCHED 4910ms: gomaxprocs=4 idleprocs=3 threads=10 spinningthreads=0 needspinning=0 idlethreads=6 runqueue=1 [ 0 0 0 0 ] schedticks=[ 690 503 777 473 ]
+# net/http/httptrace
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 2 0 0 0 ]
+# net/http/internal/httpcommon
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+SCHED 5119ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=7 runqueue=0 [ 0 0 0 0 ] schedticks=[ 690 507 779 474 ]
+# net/http/internal/http2
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 0 ]
+SCHED 206ms: gomaxprocs=4 idleprocs=3 threads=6 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1075 20 16 31 ]
+SCHED 5329ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=7 runqueue=0 [ 0 0 0 0 ] schedticks=[ 690 509 779 476 ]
+SCHED 5532ms: gomaxprocs=4 idleprocs=4 threads=10 spinningthreads=0 needspinning=0 idlethreads=7 runqueue=0 [ 0 0 0 0 ] schedticks=[ 690 509 779 477 ]
+# net/http
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 3 ]
+SCHED 206ms: gomaxprocs=4 idleprocs=0 threads=5 spinningthreads=0 needspinning=1 idlethreads=0 runqueue=1 [ 0 0 0 0 ] schedticks=[ 25 15 16 14 ]
+# example.com/workload
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# example.com/workload
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=1 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 3 1 1 1 ]
+SCHED 0ms: gomaxprocs=10 idleprocs=9 threads=7 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 0 0 0 0 0 0 ] schedticks=[ 0 0 0 0 0 0 0 0 2 5 ]
+SCHED 5735ms: gomaxprocs=4 idleprocs=3 threads=11 spinningthreads=0 needspinning=0 idlethreads=6 runqueue=0 [ 0 0 0 0 ] schedticks=[ 692 515 784 481 ]
+SCHED 5937ms: gomaxprocs=4 idleprocs=4 threads=11 spinningthreads=0 needspinning=0 idlethreads=6 runqueue=0 [ 0 0 0 0 ] schedticks=[ SCHED 209692 ms: gomaxprocs=10515  idleprocs=10784  threads=7481  spinningthreads=0]
+ needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 0 0 0 0 0 0 ] schedticks=[ 45 0 0 0 0 0 0 0 62 35 ]
+SCHED 412ms: gomaxprocs=10 idleprocs=10 threads=7 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 0 0 0 SCHED 61460 ms: gomaxprocs=40  idleprocs=40 ] threads=11 schedticks=[ 99 spinningthreads=0  needspinning=00  idlethreads=60  runqueue=00  [ 0 0 0 0 0 0 0 0 ]102  schedticks=[ 69266  515]
+ 784 481 ]
+SCHED 614ms: gomaxprocs=10 idleprocs=10 threads=7 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 0SCHED 6347 0ms: gomaxprocs=4 0 idleprocs=4 0 threads=11 0 spinningthreads=0 0 needspinning=0 ] schedticks=[  idlethreads=6141  runqueue=00  [ 0 0 0 0 0 0 0 0 ]0  schedticks=[ 6920  515145  784104  481]
+ ]
+SCHED 6549ms: gomaxprocs=4 idleprocs=4 threads=11 spinningthreads=0 needspinning=0 idlethreads=6 runqueue=0 [ 0 0 0 0 ] schedticks=[ 692 515 784 481 ]
+SCHED 825ms: gomaxprocs=10 idleprocs=8 threads=7 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 0 0 0 0 0 0 ] schedticks=[ 191 0 0 0 0 0 0 25 185 111 ]
+SCHED 6755ms: gomaxprocs=4 idleprocs=4 threads=11 spinningthreads=0 needspinning=0 idlethreads=6SCHED 1027 runqueue=0ms: gomaxprocs=10 [  idleprocs=100  threads=70  spinningthreads=00  needspinning=00 ] idlethreads=3 schedticks=[ 692 runqueue=0 515 [  7840  4810  ]
+0 0 0 0 0 0 0 0 ] schedticks=[ 220 0 0 0 0 0 0 70 237 111 ]
+SCHED 6963SCHED 1233ms: gomaxprocs=4ms: gomaxprocs=10 idleprocs=4 idleprocs=10 threads=11 threads=7 spinningthreads=0 spinningthreads=0 needspinning=0 needspinning=0 idlethreads=6 idlethreads=3 runqueue=0 runqueue=0 [  [ 0 0 0 0 0 0 0 ]0  schedticks=[ 6920  5150  7840  4810  ]
+0 0 ] schedticks=[ 260 0 0 0 0 0 0 121 285 111 ]
+SCHED 7168ms: gomaxprocs=4 idleprocs=4 threads=11 spinningthreads=0 needspinning=0 idlethreads=6 runqueue=0 [ 0 0 0 0 ] schedticks=[ 692 515 784 481 ]
+SCHED 1440ms: gomaxprocs=10 idleprocs=10 threads=7 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 0 0 0 0 0 0 ] schedticks=[ 305 0 0 0 0 0 0 148 335 126 ]
+SCHED 7372ms: gomaxprocs=4 idleprocs=4 threads=11 spinningthreads=0 needspinning=0 idlethreads=6 runqueue=0 [ 0 0 0 0 ] schedticks=[ 692 515 784 481 ]
+SCHED 1650ms: gomaxprocs=10 idleprocs=10 threads=7 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 0 0 0 0 0 0 ] schedticks=[ 348 0 0 0 0 0 0 148 384 162 ]
+SCHED 7578ms: gomaxprocs=4 idleprocs=4 threads=11 spinningthreads=0 needspinning=0 idlethreads=6 runqueue=0 [ 0 0 0 0 ] schedticks=[ 692 515 784 481 ]
+SCHED 1852ms: gomaxprocs=10 idleprocs=10 threads=7 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 0 0 0 0 0 0 ] schedticks=[ 389 0 0 0 0 0 0 148 430 207 ]
+SCHED 2056ms: gomaxprocs=10 idleprocs=10 threads=7 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 0 0 0 0 SCHED 77880 ms: gomaxprocs=40 ] idleprocs=4 schedticks=[ 405 threads=11 0 spinningthreads=0 0 needspinning=0 0 idlethreads=6 0 runqueue=0 0 [  00  1480  4690  2360 ] ]
+ schedticks=[ 692 515 784 481 ]

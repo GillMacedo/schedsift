@@ -1,0 +1,128 @@
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# internal/goarch
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 0 3 ]
+# internal/byteorder
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/godebugs
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 2 ] schedticks=[ 1 0 0 3 ]
+# internal/coverage/rtcov
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/goos
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/profilerecord
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 1 0 0 0 ] schedticks=[ 0 0 0 0 ]
+# internal/cpu
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 2 1 ]
+# internal/cpu
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/cpu
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=5 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 3 ]
+# internal/cpu
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# internal/runtime/syscall/linux
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# internal/runtime/syscall/linux
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/runtime/syscall/linux
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 1 ] schedticks=[ 0 0 0 3 ]
+# internal/abi
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 3 ]
+# internal/abi
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 0 2 ]
+# internal/abi
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# internal/chacha8rand
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 1 ] schedticks=[ 0 0 0 3 ]
+# internal/chacha8rand
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 2 ] schedticks=[ 1 0 0 3 ]
+# internal/chacha8rand
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 3 3 ]
+# internal/goexperiment
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# internal/bytealg
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 3 ]
+# internal/bytealg
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# internal/bytealg
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 3 0 0 0 ]
+# internal/bytealg
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# internal/bytealg
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 2 3 ]
+# internal/bytealg
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 3 0 0 0 ]
+# math/bits
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# internal/runtime/gc
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 1 ] schedticks=[ 1 0 0 3 ]
+# internal/runtime/atomic
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=5 spinningthreads=0 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# internal/runtime/atomic
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/runtime/atomic
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 3 ]
+# internal/runtime/exithook
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# internal/asan
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 2 0 0 0 ] schedticks=[ 2 0 0 0 ]
+# internal/runtime/sys
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=5 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 0 3 ]
+# internal/runtime/sys
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# internal/runtime/sys
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# internal/msan
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+# internal/race
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/runtime/math
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/runtime/pprof/label
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# internal/runtime/gc/scan
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 3 0 0 2 ]
+# internal/stringslite
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 1 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# internal/trace/tracev2
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 2 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# internal/strconv
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+# internal/runtime/maps
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 1 0 0 2 ]
+# internal/runtime/maps
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 3 0 1 3 ]
+# internal/runtime/maps
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# internal/runtime/cgroup
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=4 spinningthreads=1 needspinning=0 idlethreads=1 runqueue=0 [ 2 0 0 0 ] schedticks=[ 4 0 0 0 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 1 0 0 0 ] schedticks=[ 1 0 0 3 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 1 ]
+SCHED 208ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=1 [ 0 0 0 0 ] schedticks=[ 15 14 13 17 ]
+SCHED 414ms: gomaxprocs=4 idleprocs=3 threads=6 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 26 23 26 33 ]
+SCHED 615ms: gomaxprocs=4 idleprocs=3 threads=6 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 41 37 32 39 ]
+SCHED 828ms: gomaxprocs=4 idleprocs=0 threads=6 spinningthreads=0 needspinning=1 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 55 1014 40 55 ]
+SCHED 1028ms: gomaxprocs=4 idleprocs=0 threads=6 spinningthreads=0 needspinning=1 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 73 2893 53 71 ]
+SCHED 1235ms: gomaxprocs=4 idleprocs=0 threads=6 spinningthreads=0 needspinning=1 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 85 2914 2249 86 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 1 3 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 3 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=5 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 1 ] schedticks=[ 0 0 0 3 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 2 4 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 3 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# runtime
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=5 spinningthreads=2 needspinning=0 idlethreads=1 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 1 2 ]
+# example.com/broken
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 0 2 ]
+./main.go:4:2: undefined: undefinedCall

@@ -1,0 +1,29 @@
+SCHED 0ms: gomaxprocs=4 idleprocs=3 threads=6 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1 0 0 3 ]
+2026/12/17 17:30:07 http: panic serving 127.0.0.1:33776: boom
+goroutine 18 [running]:
+net/http.(*conn).serve.func1()
+	/usr/local/go/src/net/http/server.go:1963 +0xac
+panic({0x51e7f0?, 0x29fa90?})
+	/usr/local/go/src/runtime/panic.go:859 +0x120
+main.serve.func1({0x562930, 0x637c73788000}, 0x637c7367baf8?)
+	/workspace/repo/examples/workload/main.go:124 +0x134
+net/http.HandlerFunc.ServeHTTP(0x0?, {0x562930?, 0x637c73788000?}, 0x637c7367bae0?)
+	/usr/local/go/src/net/http/server.go:2362 +0x38
+net/http.serverHandler.ServeHTTP({0x637c736aa000?}, {0x562930?, 0x637c73788000?}, 0x1?)
+	/usr/local/go/src/net/http/server.go:3440 +0xb0
+net/http.(*conn).serve(0x637c73698000, {0x562c88, 0x637c73714120})
+	/usr/local/go/src/net/http/server.go:2161 +0x5a0
+created by net/http.(*Server).Serve in goroutine 7
+	/usr/local/go/src/net/http/server.go:3608 +0x3e8
+SCHED 500ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 7 101 127 101 ]
+SCHED 1009ms: gomaxprocs=4 idleprocs=3 threads=8 spinningthreads=1 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 7 204 253 209 ]
+SCHED 1520ms: gomaxprocs=4 idleprocs=2 threads=8 spinningthreads=1 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 7 293 369 330 ]
+gc 1 @2.008s 0%: 0.055+1.5+0.020 ms clock, 0.22+0.37/0.38/0.61+0.083 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 2030ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 31 431 474 429 ]
+SCHED 2539ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 31 533 580 549 ]
+SCHED 3050ms: gomaxprocs=4 idleprocs=3 threads=8 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 31 625 673 667 ]
+SCHED 3551ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 31 722 801 765 ]
+SCHED 4058ms: gomaxprocs=4 idleprocs=2 threads=8 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 82 822 861 869 ]
+gc 2 @4.454s 0%: 0.41+2.6+0.084 ms clock, 1.6+1.4/1.6/2.1+0.33 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 4566ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 194 924 870 992 ]
+SCHED 5075ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 271 1026 888 1078 ]

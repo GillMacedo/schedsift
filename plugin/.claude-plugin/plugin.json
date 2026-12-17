@@ -1,0 +1,13 @@
+{
+  "name": "schedsift",
+  "version": "0.1.0",
+  "description": "Read the lines a Go program prints with GODEBUG=schedtrace=1000,gctrace=1 and report CPU saturation, GOMAXPROCS above a container CPU limit, OS threads piling up, GC CPU cost, a heap held at GOMEMLIMIT, live heap growth and long stop-the-world pauses. Refuses cut-off, crashed, mixed or failed-build logs.",
+  "author": {
+    "name": "Giulliano Macedo",
+    "url": "https://github.com/GillMacedo"
+  },
+  "homepage": "https://github.com/GillMacedo/schedsift",
+  "repository": "https://github.com/GillMacedo/schedsift",
+  "license": "MIT",
+  "keywords": ["go", "golang", "gomaxprocs", "schedtrace", "gctrace", "godebug", "garbage-collection", "kubernetes", "cpu-throttling", "performance"]
+}

@@ -1,0 +1,24 @@
+SCHED 0ms: gomaxprocs=4 idleprocs=2 threads=7 spinningthreads=1 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 0 0 2 4 ]
+SCHED 506ms: gomaxprocs=4 idleprocs=4 threads=7 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 105 0 118 110 ]
+SCHED 1016ms: gomaxprocs=4 idleprocs=4 threads=7 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 211 0 234 213 ]
+SCHED 1525ms: gomaxprocs=4 idleprocs=4 threads=7 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 326 0 352 308 ]
+SCHED 2035ms: gomaxprocs=4 idleprocs=4 threads=7 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 428 0 469 432 ]
+gc 1 @2.216s 0%: 0.10+1.4+0.012 ms clock, 0.41+0.54/0.81/0.13+0.050 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 2542ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 467 78 566 550 ]
+SCHED 3050ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 467 197 674 666 ]
+SCHED 3557ms: gomaxprocs=4 idleprocs=3 threads=8 spinningthreads=1 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 467 314 788 781 ]
+SCHED 4067ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 467 433 907 889 ]
+SCHED 4567ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 505 543 1020 968 ]
+gc 2 @4.576s 0%: 0.071+0.73+0.010 ms clock, 0.28+0.19/0.29/0.32+0.040 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 5068ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 616 551 1149 1085 ]
+SCHED 5576ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 721 660 1176 1170 ]
+SCHED 6083ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 821 781 1176 1293 ]
+SCHED 6590ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 927 890 1176 1396 ]
+gc 3 @6.912s 0%: 0.090+1.5+0.012 ms clock, 0.36+0.22/0.27/0.36+0.051 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 7095ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 973 991 1299 1483 ]
+SCHED 7596ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1094 992 1403 1591 ]
+SCHED 8100ms: gomaxprocs=4 idleprocs=3 threads=8 spinningthreads=0 needspinning=0 idlethreads=3 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1203 1021 1526 1659 ]
+SCHED 8601ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1316 1132 1642 1659 ]
+SCHED 9105ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1427 1231 1773 1659 ]
+gc 4 @9.324s 0%: 0.12+0.50+0.049 ms clock, 0.48+0.086/0.19/0.16+0.19 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 9612ms: gomaxprocs=4 idleprocs=4 threads=8 spinningthreads=0 needspinning=0 idlethreads=4 runqueue=0 [ 0 0 0 0 ] schedticks=[ 1519 1309 1877 1723 ]

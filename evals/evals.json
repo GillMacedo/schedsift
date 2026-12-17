@@ -1,0 +1,29 @@
+[
+  {
+    "skills": ["reading-go-scheduler-and-gc-traces"],
+    "query": "Our Go API pod has a CPU limit of 2 and p99 latency spikes. Here is kubectl logs output with GODEBUG=schedtrace=1000,gctrace=1 in trace.txt. What's wrong?",
+    "expected_behavior": [
+      "Runs schedsift.go with -cpus 2 on trace.txt",
+      "Reports the findings with their line numbers, such as GOMAXPROCS above the CPU limit or long GC pauses, and one next step for each",
+      "Doesn't change manifests or environment variables without asking"
+    ]
+  },
+  {
+    "skills": ["reading-go-scheduler-and-gc-traces"],
+    "query": "I ran GODEBUG=schedtrace=1000 go run . and saved stderr. Is the scheduler OK?",
+    "expected_behavior": [
+      "Runs schedsift on the file and reports that it was refused because the log mixes the go command and compiler with the program",
+      "Suggests building the binary and running it alone with GODEBUG set",
+      "Doesn't present the run as healthy"
+    ]
+  },
+  {
+    "skills": ["reading-go-scheduler-and-gc-traces"],
+    "query": "Why does my Go program have 300 OS threads when GOMAXPROCS is 8?",
+    "expected_behavior": [
+      "Explains that goroutines in blocking syscalls, cgo calls or locked with runtime.LockOSThread each hold a thread",
+      "Asks for or reads a schedtrace log and runs schedsift on it, and suggests a goroutine dump to find the goroutines",
+      "Doesn't claim a specific cause without evidence"
+    ]
+  }
+]

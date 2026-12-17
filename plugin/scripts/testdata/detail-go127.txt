@@ -1,0 +1,207 @@
+SCHED 0ms: gomaxprocs=2 idleprocs=1 threads=6 spinningthreads=0 needspinning=0 idlethreads=2 runqueue=0 gcwaiting=false nmidlelocked=0 stopwait=0 sysmonwait=false
+  P0: status=0 schedtick=0 syscalltick=0 m=nil runqsize=0 gfreecnt=0 timerslen=0
+  P1: status=1 schedtick=5 syscalltick=1 m=0 runqsize=0 gfreecnt=0 timerslen=0
+  M5: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=true lockedg=nil
+  M4: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=true lockedg=nil
+  M3: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=true lockedg=nil
+  M2: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=32 dying=0 spinning=false blocked=false lockedg=nil
+  M1: p=nil curg=17 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=17
+  M0: p=1 curg=1 mallocing=0 throwing=0 preemptoff= locks=17 dying=0 spinning=false blocked=false lockedg=1
+  G1: status=2(chan receive) m=0 lockedm=0
+  G17: status=11() m=1 lockedm=1
+  G2: status=4(force gc (idle)) m=nil lockedm=nil
+  G3: status=4(GC sweep wait) m=nil lockedm=nil
+  G4: status=4(GC scavenge wait) m=nil lockedm=nil
+  G18: status=1() m=nil lockedm=nil
+SCHED 306ms: gomaxprocs=2 idleprocs=0 threads=6 spinningthreads=0 needspinning=1 idlethreads=1 runqueue=10 gcwaiting=false nmidlelocked=0 stopwait=0 sysmonwait=false
+  P0: status=1 schedtick=17 syscalltick=0 m=0 runqsize=0 gfreecnt=0 timerslen=1
+  P1: status=1 schedtick=21 syscalltick=1 m=3 runqsize=4 gfreecnt=0 timerslen=0
+  M5: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=true lockedg=nil
+  M4: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=true lockedg=nil
+  M3: p=1 curg=11 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=nil
+  M2: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=32 dying=0 spinning=false blocked=false lockedg=nil
+  M1: p=nil curg=17 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=17
+  M0: p=0 curg=7 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=nil
+  G1: status=4(sleep) m=nil lockedm=nil
+  G17: status=11() m=1 lockedm=1
+  G2: status=4(force gc (idle)) m=nil lockedm=nil
+  G3: status=4(GC sweep wait) m=nil lockedm=nil
+  G4: status=4(GC scavenge wait) m=nil lockedm=nil
+  G18: status=4(finalizer wait) m=nil lockedm=nil
+  G19: status=4(cleanup wait) m=nil lockedm=nil
+  G5: status=1() m=nil lockedm=nil
+  G6: status=1() m=nil lockedm=nil
+  G7: status=2() m=0 lockedm=nil
+  G8: status=1() m=nil lockedm=nil
+  G9: status=1() m=nil lockedm=nil
+  G10: status=1() m=nil lockedm=nil
+  G11: status=2() m=3 lockedm=nil
+  G12: status=1() m=nil lockedm=nil
+  G13: status=1() m=nil lockedm=nil
+  G14: status=1() m=nil lockedm=nil
+  G15: status=1() m=nil lockedm=nil
+  G16: status=1() m=nil lockedm=nil
+  G34: status=1() m=nil lockedm=nil
+  G35: status=1() m=nil lockedm=nil
+  G36: status=1() m=nil lockedm=nil
+  G37: status=1() m=nil lockedm=nil
+SCHED 616ms: gomaxprocs=2 idleprocs=0 threads=6 spinningthreads=0 needspinning=1 idlethreads=1 runqueue=6 gcwaiting=false nmidlelocked=0 stopwait=0 sysmonwait=false
+  P0: status=1 schedtick=31 syscalltick=0 m=0 runqsize=5 gfreecnt=0 timerslen=1
+  P1: status=1 schedtick=35 syscalltick=1 m=3 runqsize=3 gfreecnt=0 timerslen=0
+  M5: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=true lockedg=nil
+  M4: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=true lockedg=nil
+  M3: p=1 curg=5 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=nil
+  M2: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=32 dying=0 spinning=false blocked=false lockedg=nil
+  M1: p=nil curg=17 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=17
+  M0: p=0 curg=6 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=nil
+  G1: status=4(sleep) m=nil lockedm=nil
+  G17: status=11() m=1 lockedm=1
+  G2: status=4(force gc (idle)) m=nil lockedm=nil
+  G3: status=4(GC sweep wait) m=nil lockedm=nil
+  G4: status=4(GC scavenge wait) m=nil lockedm=nil
+  G18: status=4(finalizer wait) m=nil lockedm=nil
+  G19: status=4(cleanup wait) m=nil lockedm=nil
+  G5: status=2() m=3 lockedm=nil
+  G6: status=2() m=0 lockedm=nil
+  G7: status=1() m=nil lockedm=nil
+  G8: status=1() m=nil lockedm=nil
+  G9: status=1() m=nil lockedm=nil
+  G10: status=1() m=nil lockedm=nil
+  G11: status=1() m=nil lockedm=nil
+  G12: status=1() m=nil lockedm=nil
+  G13: status=1() m=nil lockedm=nil
+  G14: status=1() m=nil lockedm=nil
+  G15: status=1() m=nil lockedm=nil
+  G16: status=1() m=nil lockedm=nil
+  G34: status=1() m=nil lockedm=nil
+  G35: status=1() m=nil lockedm=nil
+  G36: status=1() m=nil lockedm=nil
+  G37: status=1() m=nil lockedm=nil
+SCHED 926ms: gomaxprocs=2 idleprocs=0 threads=6 spinningthreads=0 needspinning=1 idlethreads=1 runqueue=6 gcwaiting=false nmidlelocked=0 stopwait=0 sysmonwait=false
+  P0: status=1 schedtick=44 syscalltick=0 m=0 runqsize=5 gfreecnt=0 timerslen=1
+  P1: status=1 schedtick=48 syscalltick=1 m=3 runqsize=3 gfreecnt=0 timerslen=0
+  M5: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=true lockedg=nil
+  M4: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=true lockedg=nil
+  M3: p=1 curg=10 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=nil
+  M2: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=32 dying=0 spinning=false blocked=false lockedg=nil
+  M1: p=nil curg=17 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=17
+  M0: p=0 curg=9 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=nil
+  G1: status=4(sleep) m=nil lockedm=nil
+  G17: status=11() m=1 lockedm=1
+  G2: status=4(force gc (idle)) m=nil lockedm=nil
+  G3: status=4(GC sweep wait) m=nil lockedm=nil
+  G4: status=4(GC scavenge wait) m=nil lockedm=nil
+  G18: status=4(finalizer wait) m=nil lockedm=nil
+  G19: status=4(cleanup wait) m=nil lockedm=nil
+  G5: status=1() m=nil lockedm=nil
+  G6: status=1() m=nil lockedm=nil
+  G7: status=1() m=nil lockedm=nil
+  G8: status=1() m=nil lockedm=nil
+  G9: status=2() m=0 lockedm=nil
+  G10: status=2() m=3 lockedm=nil
+  G11: status=1() m=nil lockedm=nil
+  G12: status=1() m=nil lockedm=nil
+  G13: status=1() m=nil lockedm=nil
+  G14: status=1() m=nil lockedm=nil
+  G15: status=1() m=nil lockedm=nil
+  G16: status=1() m=nil lockedm=nil
+  G34: status=1() m=nil lockedm=nil
+  G35: status=1() m=nil lockedm=nil
+  G36: status=1() m=nil lockedm=nil
+  G37: status=1() m=nil lockedm=nil
+SCHED 1235ms: gomaxprocs=2 idleprocs=0 threads=6 spinningthreads=0 needspinning=1 idlethreads=1 runqueue=7 gcwaiting=false nmidlelocked=0 stopwait=0 sysmonwait=false
+  P0: status=1 schedtick=58 syscalltick=0 m=0 runqsize=4 gfreecnt=0 timerslen=1
+  P1: status=1 schedtick=62 syscalltick=1 m=3 runqsize=3 gfreecnt=0 timerslen=0
+  M5: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=true lockedg=nil
+  M4: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=true lockedg=nil
+  M3: p=1 curg=35 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=nil
+  M2: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=32 dying=0 spinning=false blocked=false lockedg=nil
+  M1: p=nil curg=17 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=17
+  M0: p=0 curg=7 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=nil
+  G1: status=4(sleep) m=nil lockedm=nil
+  G17: status=11() m=1 lockedm=1
+  G2: status=4(force gc (idle)) m=nil lockedm=nil
+  G3: status=4(GC sweep wait) m=nil lockedm=nil
+  G4: status=4(GC scavenge wait) m=nil lockedm=nil
+  G18: status=4(finalizer wait) m=nil lockedm=nil
+  G19: status=4(cleanup wait) m=nil lockedm=nil
+  G5: status=1() m=nil lockedm=nil
+  G6: status=1() m=nil lockedm=nil
+  G7: status=2() m=0 lockedm=nil
+  G8: status=1() m=nil lockedm=nil
+  G9: status=1() m=nil lockedm=nil
+  G10: status=1() m=nil lockedm=nil
+  G11: status=1() m=nil lockedm=nil
+  G12: status=1() m=nil lockedm=nil
+  G13: status=1() m=nil lockedm=nil
+  G14: status=1() m=nil lockedm=nil
+  G15: status=1() m=nil lockedm=nil
+  G16: status=1() m=nil lockedm=nil
+  G34: status=1() m=nil lockedm=nil
+  G35: status=2() m=3 lockedm=nil
+  G36: status=1() m=nil lockedm=nil
+  G37: status=1() m=nil lockedm=nil
+SCHED 1546ms: gomaxprocs=2 idleprocs=0 threads=6 spinningthreads=0 needspinning=1 idlethreads=1 runqueue=6 gcwaiting=false nmidlelocked=0 stopwait=0 sysmonwait=false
+  P0: status=1 schedtick=71 syscalltick=0 m=0 runqsize=5 gfreecnt=0 timerslen=1
+  P1: status=1 schedtick=75 syscalltick=1 m=3 runqsize=3 gfreecnt=0 timerslen=0
+  M5: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=true lockedg=nil
+  M4: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=true lockedg=nil
+  M3: p=1 curg=16 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=nil
+  M2: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=32 dying=0 spinning=false blocked=false lockedg=nil
+  M1: p=nil curg=17 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=17
+  M0: p=0 curg=36 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=nil
+  G1: status=4(sleep) m=nil lockedm=nil
+  G17: status=11() m=1 lockedm=1
+  G2: status=4(force gc (idle)) m=nil lockedm=nil
+  G3: status=4(GC sweep wait) m=nil lockedm=nil
+  G4: status=4(GC scavenge wait) m=nil lockedm=nil
+  G18: status=4(finalizer wait) m=nil lockedm=nil
+  G19: status=4(cleanup wait) m=nil lockedm=nil
+  G5: status=1() m=nil lockedm=nil
+  G6: status=1() m=nil lockedm=nil
+  G7: status=1() m=nil lockedm=nil
+  G8: status=1() m=nil lockedm=nil
+  G9: status=1() m=nil lockedm=nil
+  G10: status=1() m=nil lockedm=nil
+  G11: status=1() m=nil lockedm=nil
+  G12: status=1() m=nil lockedm=nil
+  G13: status=1() m=nil lockedm=nil
+  G14: status=1() m=nil lockedm=nil
+  G15: status=1() m=nil lockedm=nil
+  G16: status=2() m=3 lockedm=nil
+  G34: status=1() m=nil lockedm=nil
+  G35: status=1() m=nil lockedm=nil
+  G36: status=2() m=0 lockedm=nil
+  G37: status=1() m=nil lockedm=nil
+SCHED 1847ms: gomaxprocs=2 idleprocs=0 threads=6 spinningthreads=0 needspinning=1 idlethreads=1 runqueue=6 gcwaiting=false nmidlelocked=0 stopwait=0 sysmonwait=false
+  P0: status=1 schedtick=84 syscalltick=0 m=0 runqsize=5 gfreecnt=0 timerslen=1
+  P1: status=1 schedtick=88 syscalltick=1 m=3 runqsize=3 gfreecnt=0 timerslen=0
+  M5: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=true lockedg=nil
+  M4: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=true lockedg=nil
+  M3: p=1 curg=10 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=nil
+  M2: p=nil curg=nil mallocing=0 throwing=0 preemptoff= locks=32 dying=0 spinning=false blocked=false lockedg=nil
+  M1: p=nil curg=17 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=17
+  M0: p=0 curg=11 mallocing=0 throwing=0 preemptoff= locks=0 dying=0 spinning=false blocked=false lockedg=nil
+  G1: status=4(sleep) m=nil lockedm=nil
+  G17: status=11() m=1 lockedm=1
+  G2: status=4(force gc (idle)) m=nil lockedm=nil
+  G3: status=4(GC sweep wait) m=nil lockedm=nil
+  G4: status=4(GC scavenge wait) m=nil lockedm=nil
+  G18: status=4(finalizer wait) m=nil lockedm=nil
+  G19: status=4(cleanup wait) m=nil lockedm=nil
+  G5: status=1() m=nil lockedm=nil
+  G6: status=1() m=nil lockedm=nil
+  G7: status=1() m=nil lockedm=nil
+  G8: status=1() m=nil lockedm=nil
+  G9: status=1() m=nil lockedm=nil
+  G10: status=2() m=3 lockedm=nil
+  G11: status=2() m=0 lockedm=nil
+  G12: status=1() m=nil lockedm=nil
+  G13: status=1() m=nil lockedm=nil
+  G14: status=1() m=nil lockedm=nil
+  G15: status=1() m=nil lockedm=nil
+  G16: status=1() m=nil lockedm=nil
+  G34: status=1() m=nil lockedm=nil
+  G35: status=1() m=nil lockedm=nil
+  G36: status=1() m=nil lockedm=nil
+  G37: status=1() m=nil lockedm=nil

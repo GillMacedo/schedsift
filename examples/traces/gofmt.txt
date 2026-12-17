@@ -1,0 +1,54 @@
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=4 spinningthreads=2 needspinning=0 idlethreads=0 runqueue=0 [ 0 0 0 0 ] schedticks=[ 4 0 1 1 ]
+gc 1 @0.003s 8%: 0.12+0.81+0.33 ms clock, 0.50+0.42/0.53/0+1.3 ms cpu, 3->4->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 2 @0.009s 9%: 0.092+0.83+0.055 ms clock, 0.36+0.92/0.59/0+0.22 ms cpu, 4->4->1 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 3 @0.013s 13%: 0.26+0.75+1.2 ms clock, 1.0+1.1/0.63/0+4.9 ms cpu, 3->4->2 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 4 @0.017s 15%: 1.0+3.0+0.028 ms clock, 4.3+0.041/1.1/0+0.11 ms cpu, 4->4->2 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 5 @0.023s 12%: 0.077+6.6+0.085 ms clock, 0.31+0.27/1.3/0+0.34 ms cpu, 4->5->3 MB, 5 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 6 @0.033s 12%: 0.10+1.9+0.035 ms clock, 0.43+0.26/1.8/0+0.14 ms cpu, 5->6->3 MB, 6 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 7 @0.037s 13%: 0.067+2.5+0.061 ms clock, 0.27+0.57/2.3/0+0.24 ms cpu, 6->8->5 MB, 8 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 8 @0.042s 15%: 1.3+3.4+0.074 ms clock, 5.2+0.25/3.3/0+0.29 ms cpu, 10->12->7 MB, 12 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 50ms: gomaxprocs=4 idleprocs=0 threads=6 spinningthreads=0 needspinning=1 idlethreads=1 runqueue=1 [ 6 0 22 23 ] schedticks=[ 167 154 183 215 ]
+gc 9 @0.051s 15%: 0.075+4.0+0.044 ms clock, 0.30+0.80/3.7/0+0.17 ms cpu, 12->14->6 MB, 15 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 10 @0.066s 12%: 0.41+4.0+0.035 ms clock, 1.6+0.055/2.4/0+0.14 ms cpu, 12->13->5 MB, 14 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 11 @0.078s 12%: 0.71+2.5+0.072 ms clock, 2.8+1.1/2.3/0+0.29 ms cpu, 9->11->5 MB, 11 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 12 @0.087s 12%: 0.028+3.1+0.027 ms clock, 0.11+0.43/2.9/0+0.11 ms cpu, 10->12->6 MB, 12 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 13 @0.094s 12%: 0.085+3.3+0.065 ms clock, 0.34+0.12/3.1/0+0.26 ms cpu, 11->12->6 MB, 13 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 14 @0.100s 12%: 0.092+3.3+0.081 ms clock, 0.36+1.0/3.1/0+0.32 ms cpu, 11->13->7 MB, 13 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 111ms: gomaxprocs=4 idleprocs=0 threads=7 spinningthreads=0 needspinning=1 idlethreads=2 runqueue=16 [ 91 139 26 3 ] schedticks=[ 429 213 467 411 ]
+gc 15 @0.109s 13%: 0.062+4.3+0.051 ms clock, 0.25+3.0/3.7/0+0.20 ms cpu, 14->16->9 MB, 15 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 16 @0.119s 13%: 1.6+5.1+0.085 ms clock, 6.7+1.3/4.8/0+0.34 ms cpu, 17->20->12 MB, 20 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 17 @0.136s 13%: 0.098+5.7+0.055 ms clock, 0.39+0.34/5.6/0+0.22 ms cpu, 22->26->13 MB, 26 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 18 @0.149s 13%: 0.13+5.0+0.044 ms clock, 0.55+0.61/4.8/0+0.17 ms cpu, 24->27->12 MB, 28 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 19 @0.161s 12%: 0.081+3.4+0.073 ms clock, 0.32+0.49/3.3/0+0.29 ms cpu, 22->23->8 MB, 26 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 166ms: gomaxprocs=4 idleprocs=0 threads=9 spinningthreads=0 needspinning=1 idlethreads=4 runqueue=3 [ 5 0 0 2 ] schedticks=[ 533 365 539 470 ]
+gc 20 @0.171s 12%: 0.13+6.0+0.18 ms clock, 0.52+1.2/4.1/0+0.72 ms cpu, 14->16->7 MB, 17 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 21 @0.180s 13%: 0.070+4.2+0.079 ms clock, 0.28+2.3/3.3/0+0.31 ms cpu, 13->15->9 MB, 15 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 22 @0.190s 13%: 0.083+5.5+0.047 ms clock, 0.33+9.1/0/0+0.18 ms cpu, 17->20->12 MB, 20 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 23 @0.203s 14%: 0.078+8.9+0.057 ms clock, 0.31+6.5/5.1/0+0.22 ms cpu, 21->25->16 MB, 25 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 226ms: gomaxprocs=4 idleprocs=0 threads=9 spinningthreads=0 needspinning=1 idlethreads=6 runqueue=39 [ 3 2 8 5 ] schedticks=[ 685 548 744 599 ]
+gc 24 @0.225s 14%: 3.9+10+0.097 ms clock, 15+0.96/10/0+0.39 ms cpu, 29->34->18 MB, 34 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 25 @0.253s 14%: 0.13+8.0+0.067 ms clock, 0.55+1.2/7.9/0+0.27 ms cpu, 31->36->16 MB, 37 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 26 @0.271s 14%: 0.088+6.2+0.047 ms clock, 0.35+0.67/6.1/0+0.18 ms cpu, 29->32->12 MB, 34 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 285ms: gomaxprocs=4 idleprocs=0 threads=9 spinningthreads=0 needspinning=1 idlethreads=4 runqueue=1 [ 1 8 0 0 ] schedticks=[ 722 607 1114 633 ]
+gc 27 @0.286s 14%: 0.10+2.1+0.049 ms clock, 0.43+0.25/1.8/0+0.19 ms cpu, 21->21->3 MB, 25 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 28 @0.290s 14%: 0.11+3.1+0.068 ms clock, 0.47+0.31/2.9/0+0.27 ms cpu, 7->8->4 MB, 8 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 29 @0.298s 13%: 0.14+0.84+0.036 ms clock, 0.58+0.32/0.70/0+0.14 ms cpu, 7->8->2 MB, 9 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 30 @0.301s 13%: 0.098+1.2+0.070 ms clock, 0.39+0.22/1.0/0+0.28 ms cpu, 4->4->2 MB, 5 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 31 @0.304s 14%: 0.12+1.3+0.099 ms clock, 0.49+0.22/1.1/0+0.39 ms cpu, 5->5->3 MB, 6 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 32 @0.310s 13%: 0.33+3.0+0.057 ms clock, 1.3+0.23/1.7/0+0.23 ms cpu, 9->10->5 MB, 9 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 33 @0.318s 13%: 0.072+2.0+0.071 ms clock, 0.29+1.0/1.9/0+0.28 ms cpu, 10->12->6 MB, 12 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 34 @0.326s 13%: 0.072+3.6+0.033 ms clock, 0.28+0.24/3.5/0+0.13 ms cpu, 11->13->9 MB, 12 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 35 @0.336s 13%: 0.12+4.4+0.11 ms clock, 0.50+0.36/4.0/0+0.45 ms cpu, 16->17->10 MB, 19 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 344ms: gomaxprocs=4 idleprocs=0 threads=9 spinningthreads=0 needspinning=1 idlethreads=4 runqueue=10 [ 26 0 87 30 ] schedticks=[ 877 675 1299 812 ]
+gc 36 @0.347s 13%: 0.13+6.0+0.075 ms clock, 0.54+0.47/5.7/0+0.30 ms cpu, 18->21->13 MB, 21 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 37 @0.360s 13%: 0.16+8.4+0.047 ms clock, 0.65+1.4/8.2/0+0.18 ms cpu, 23->26->15 MB, 27 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 38 @0.378s 13%: 0.26+3.4+0.037 ms clock, 1.0+0.47/3.2/0+0.15 ms cpu, 26->28->11 MB, 31 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 39 @0.389s 13%: 0.15+3.6+0.10 ms clock, 0.60+0.47/3.4/0+0.41 ms cpu, 20->22->12 MB, 23 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 400ms: gomaxprocs=4 idleprocs=0 threads=9 spinningthreads=0 needspinning=1 idlethreads=4 runqueue=14 [ 1 5 6 4 ] schedticks=[ 909 716 1362 892 ]
+gc 40 @0.400s 13%: 0.12+3.8+0.040 ms clock, 0.49+1.1/3.6/0+0.16 ms cpu, 21->23->10 MB, 24 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 41 @0.411s 13%: 0.10+3.6+0.043 ms clock, 0.42+0.40/3.4/0+0.17 ms cpu, 18->21->10 MB, 21 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 42 @0.421s 13%: 0.13+2.2+0.045 ms clock, 0.53+0.47/2.1/0+0.18 ms cpu, 19->20->7 MB, 22 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 43 @0.427s 13%: 0.28+3.2+0.056 ms clock, 1.1+0.42/2.7/0+0.22 ms cpu, 13->17->11 MB, 16 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 44 @0.442s 12%: 0.018+2.8+0.028 ms clock, 0.072+0/1.4/3.3+0.11 ms cpu, 19->19->8 MB, 22 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 456ms: gomaxprocs=4 idleprocs=1 threads=9 spinningthreads=1 needspinning=0 idlethreads=4 runqueue=2 [ 0 0 0 0 ] schedticks=[ 1046 751 1486 936 ]
+gc 45 @0.468s 12%: 0.040+3.7+0.045 ms clock, 0.16+0/3.3/0.87+0.18 ms cpu, 15->15->9 MB, 17 MB goal, 0 MB stacks, 0 MB globals, 4 P
