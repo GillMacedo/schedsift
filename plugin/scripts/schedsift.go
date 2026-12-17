@@ -38,6 +38,7 @@ const (
 	growthFactor      = 2.0  // last quarter median vs first quarter median
 	growthMinMB       = 16   // and at least this many MB more
 	longPauseMS       = 10.0 // stop-the-world phase that is a finding
+	slowSampleGapMS   = 5000 // median SCHED gap at which short bursts are missed
 	maxEvidenceShown  = 3
 	maxReasonableProc = 1 << 20
 )
@@ -435,6 +436,9 @@ func analyze(t *trace, cpus float64) report {
 		}
 		r.header = append(r.header, h)
 		r.findings = append(r.findings, schedFindings(t.samples, cpus)...)
+		if gap := medianSampleGap(t.samples); gap >= slowSampleGapMS {
+			r.notes = append(r.notes, fmt.Sprintf("SCHED samples are about %dms apart (median gap), so short CPU bursts between samples can be missed. Lower the schedtrace interval (for example schedtrace=1000) to see them.", gap))
+		}
 	} else if n == 0 {
 		r.notes = append(r.notes, "Scheduler not checked: no SCHED lines. Add schedtrace=1000 to GODEBUG.")
 	} else {
@@ -659,6 +663,16 @@ func gcFindings(cs []cycle) []finding {
 		out = append(out, f)
 	}
 	return out
+}
+
+// medianSampleGap is the median time between SCHED samples, in ms.
+func medianSampleGap(ss []sample) int64 {
+	gaps := make([]int64, 0, len(ss)-1)
+	for i := 1; i < len(ss); i++ {
+		gaps = append(gaps, ss[i].ms-ss[i-1].ms)
+	}
+	sort.Slice(gaps, func(i, j int) bool { return gaps[i] < gaps[j] })
+	return gaps[len(gaps)/2]
 }
 
 func medianLive(cs []cycle) int {

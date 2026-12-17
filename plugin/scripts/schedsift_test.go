@@ -108,6 +108,28 @@ func TestHealthyStaysQuiet(t *testing.T) {
 	}
 }
 
+// TestSlowSchedtraceNote uses a real trace captured with
+// GODEBUG=schedtrace=10000 (see examples/README.md): the samples are about
+// 10 seconds apart, so the report notes that short bursts can be missed,
+// without turning that into a finding.
+func TestSlowSchedtraceNote(t *testing.T) {
+	code, out, errs := runTool(t, nil, "-fail", "testdata/slow-schedtrace.txt")
+	if code != 0 || errs != "" {
+		t.Fatalf("exit %d, stderr %q\n%s", code, errs, out)
+	}
+	if !strings.Contains(out, "No findings in the parts that were checked.") {
+		t.Errorf("slow samples became a finding:\n%s", out)
+	}
+	if !strings.Contains(out, "ms apart (median gap), so short CPU bursts between samples can be missed. Lower the schedtrace interval") {
+		t.Errorf("missing slow-sample note:\n%s", out)
+	}
+	// The healthy example samples every 500ms and must not get the note.
+	_, out, _ = runTool(t, nil, examples+"serve.txt")
+	if strings.Contains(out, "median gap") {
+		t.Errorf("serve.txt got a slow-sample note:\n%s", out)
+	}
+}
+
 func TestFailFlag(t *testing.T) {
 	code, out, _ := runTool(t, nil, examples+"threads.txt")
 	if code != 0 || !strings.Contains(out, "OS threads piling up") {

@@ -18,4 +18,4 @@
 - `go-run.txt`: `GODEBUG=schedtrace=200 go run .` of the workload with an empty `GOCACHE`: the go command's and compiler's lines mix with the program's.
 - `build-failed.txt`: `GODEBUG=schedtrace=1000 go run .` of a module that doesn't compile.
 
-`../plugin/scripts/testdata/`, made by `../scripts/capture-testdata.sh` with Go 1.27.4 (`-go127`) and Go 1.22.12 (`-go122`): `grow` with `GOMAXPROCS=4` and `schedtrace=200,gctrace=1`, `spin` with `GOMAXPROCS=2` and `schedtrace=300,scheddetail=1`, and `timestamps.txt`, which is `grow-go127.txt` with a `kubectl logs --timestamps` style time added before each line.
+`../plugin/scripts/testdata/`, made by `../scripts/capture-testdata.sh` with Go 1.27.4 (`-go127`) and Go 1.22.12 (`-go122`): `grow` with `GOMAXPROCS=4` and `schedtrace=200,gctrace=1`, `spin` with `GOMAXPROCS=2` and `schedtrace=300,scheddetail=1`, and `timestamps.txt`, which is `grow-go127.txt` with a `kubectl logs --timestamps` style time added before each line. `slow-schedtrace.txt` is `serve` with `GOMAXPROCS=4` and `schedtrace=10000,gctrace=1` for 21 seconds, so its SCHED samples are about 10 seconds apart.
