@@ -9,6 +9,7 @@
 - **Memory limit:** goal under 1.25 × live heap in at least 3 and half of the second-half cycles with 8 MB or more live. With `GOGC=100` the goal is about 2 ×; under 8 MB, whole-MB rounding hides the ratio.
 - **Growth:** median live heap of the last quarter of cycles at least 2 × that of the first quarter and 16 MB more, with at least 10 cycles.
 - **Pauses:** a stop-the-world phase of 10 ms or more. Typical phases are well under 1 ms.
+- **Slow samples:** a median gap of 5000 ms or more between SCHED samples adds a note (not a finding) that short CPU bursts between samples can be missed. The recommended interval is 1000 ms, so five times that means whole bursts fit between samples.
 
 **Why:** flags for each threshold would make the skill harder to use and the results harder to compare. These were checked against the real traces in `examples/traces/`: each mode triggers its finding and the healthy server triggers none.
 

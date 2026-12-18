@@ -1,0 +1,17 @@
+SCHED 0ms: gomaxprocs=4 idleprocs=1 threads=6 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [ 1 0 0 0 ] schedticks=[ 0 0 0 0 ]
+gc 1 @1.228s 0%: 0.021+0.80+0.081 ms clock, 0.085+0.21/0.60/0.43+0.32 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 2 @2.712s 0%: 0.042+0.65+0.009 ms clock, 0.17+0.081/0.56/0.15+0.038 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 3 @4.133s 0%: 0.095+0.39+0.057 ms clock, 0.38+0.15/0.19/0.26+0.23 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 4 @5.587s 0%: 0.035+0.35+0.009 ms clock, 0.14+0.046/0.27/0.14+0.037 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 5 @7.018s 0%: 0.080+0.26+0.006 ms clock, 0.32+0.038/0.12/0.37+0.024 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 6 @8.440s 0%: 0.049+0.33+0.010 ms clock, 0.19+0.062/0.15/0.27+0.040 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 7 @9.868s 0%: 0.046+0.35+0.007 ms clock, 0.18+0.082/0.20/0.24+0.029 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 10008ms: gomaxprocs=4 idleprocs=4 threads=9 spinningthreads=0 needspinning=0 idlethreads=5 runqueue=0 [ 0 0 0 0 ] schedticks=[ 2564 2590 2369 2811 ]
+gc 8 @11.282s 0%: 0.071+0.22+0.018 ms clock, 0.28+0.033/0.16/0.38+0.075 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 9 @12.702s 0%: 0.051+0.23+0.029 ms clock, 0.20+0.056/0.17/0.32+0.11 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 10 @14.111s 0%: 0.037+0.21+0.006 ms clock, 0.14+0.039/0.17/0.31+0.025 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 11 @15.555s 0%: 0.038+0.29+0.005 ms clock, 0.15+0.052/0.20/0.28+0.020 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 12 @17.018s 0%: 0.048+0.30+0.11 ms clock, 0.19+0.035/0.22/0.34+0.44 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 13 @18.438s 0%: 0.19+0.39+0.097 ms clock, 0.79+0.065/0.24/0.24+0.38 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+gc 14 @19.860s 0%: 0.039+0.37+0.005 ms clock, 0.15+0.031/0.19/0.31+0.023 ms cpu, 3->3->0 MB, 4 MB goal, 0 MB stacks, 0 MB globals, 4 P
+SCHED 20015ms: gomaxprocs=4 idleprocs=1 threads=9 spinningthreads=2 needspinning=0 idlethreads=2 runqueue=0 [ 0 0 0 0 ] schedticks=[ 5577 5323 4772 5552 ]

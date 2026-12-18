@@ -188,7 +188,7 @@ Exit codes: 0 done, 1 with `-fail` when there are findings, 2 when the input can
 | Live heap grew | With 10 or more cycles, the median live heap of the last quarter of cycles is at least twice that of the first quarter and 16 MB more. It says whether it was still growing at the end | `gctrace` |
 | Long GC stop-the-world pauses | A stop-the-world phase of 10ms or more | `gctrace` |
 
-It also notes forced GC cycles (`runtime.GC` or `debug.FreeOSMemory`). The thresholds are fixed; `docs/decisions/0003-thresholds.md` explains them. A part with fewer than 3 samples or cycles is reported as not checked. If neither part can be checked, the exit code is 2.
+It also notes forced GC cycles (`runtime.GC` or `debug.FreeOSMemory`), and SCHED samples a median of 5000ms or more apart, where short CPU bursts between samples can be missed. The thresholds are fixed; `docs/decisions/0003-thresholds.md` explains them. A part with fewer than 3 samples or cycles is reported as not checked. If neither part can be checked, the exit code is 2.
 
 ### What it refuses
 
