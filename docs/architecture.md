@@ -22,7 +22,7 @@ The fields are: cycle number, seconds since start, percent of CPU spent in GC si
 2. **Failed runs.** `failedRun` looks for a `# import/path` line followed (skipping trace lines) by a compiler error, and, after the last trace line, a goroutine traceback, `fatal error:`, a signal, `exit status N` or `signal: killed`. A traceback with trace lines after it is a recovered panic and is left alone.
 3. **Parse.** Every line is matched for `SCHED` or `gc` after an optional prefix that ends in a space. A matching line that doesn't parse completely is refused, as is a file that ends partway through a trace line or inside a `scheddetail` block that lacks P lines. `SCHED` times must increase and `gc` numbers must go up by one, or the log has several processes or missing lines.
 4. **Analyze.** At least 3 samples or 3 cycles are needed for a part to be checked; if neither part has enough, the input is refused. `schedFindings` and `gcFindings` apply the rules in the README; `docs/decisions/0003-thresholds.md` gives the reasons.
-5. **Report.** A header with what was checked, the findings with line numbers, and notes for parts not checked and forced GCs. Exit 1 with `-fail` when there are findings.
+5. **Report.** `report.write` prints text by default. With `-json`, `report.writeJSON` encodes the same header, findings (title, evidence and advice) and notes as one object. Both writers run only for accepted input and share the same `-fail` exit check after reporting.
 
 ## Why the checks are strict
 

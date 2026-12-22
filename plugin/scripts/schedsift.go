@@ -10,6 +10,7 @@ package main
 import (
 	"bufio"
 	"bytes"
+	"encoding/json"
 	"errors"
 	"flag"
 	"fmt"
@@ -703,12 +704,40 @@ func (r report) write(w io.Writer) {
 	}
 }
 
+// writeJSON keeps empty lists as [] so consumers can always iterate over them.
+func (r report) writeJSON(w io.Writer) error {
+	type jsonFinding struct {
+		Title    string   `json:"title"`
+		Evidence []string `json:"evidence"`
+		Advice   string   `json:"advice"`
+	}
+	out := struct {
+		Header   []string      `json:"header"`
+		Findings []jsonFinding `json:"findings"`
+		Notes    []string      `json:"notes"`
+	}{
+		Header:   append([]string{}, r.header...),
+		Findings: make([]jsonFinding, 0, len(r.findings)),
+		Notes:    append([]string{}, r.notes...),
+	}
+	for _, f := range r.findings {
+		out.Findings = append(out.Findings, jsonFinding{
+			Title:    f.title,
+			Evidence: append([]string{}, f.evidence...),
+			Advice:   f.advice,
+		})
+	}
+	return json.NewEncoder(w).Encode(out)
+}
+
 const usage = `schedsift reads the trace lines a Go program prints with
 GODEBUG=schedtrace=1000,gctrace=1 and reports scheduler and GC problems.
 
 Usage:
-  schedsift [-fail] [-cpus N] FILE    (FILE may be - for standard input)
+  schedsift [-json] [-fail] [-cpus N] FILE    (FILE may be - for standard input)
   schedsift -version
+
+Use -json to print the report as a single JSON object instead of text.
 
 Build the program and run the binary itself, saving standard error:
   GODEBUG=schedtrace=1000,gctrace=1 ./server 2> trace.txt
@@ -724,6 +753,7 @@ func run(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 	fs.SetOutput(stderr)
 	fs.Usage = func() { fmt.Fprint(stderr, usage) }
 	fail := fs.Bool("fail", false, "exit 1 when there are findings")
+	asJSON := fs.Bool("json", false, "write the report as JSON")
 	cpus := fs.Float64("cpus", 0, "the program's CPU limit, such as a Kubernetes limits.cpu of 2 or 0.5")
 	showVersion := fs.Bool("version", false, "print the version")
 	if err := fs.Parse(args); err != nil {
@@ -760,7 +790,14 @@ func run(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 		return 2
 	}
 	r := analyze(t, *cpus)
-	r.write(stdout)
+	if *asJSON {
+		if err := r.writeJSON(stdout); err != nil {
+			fmt.Fprintf(stderr, "schedsift: writing JSON report: %v\n", err)
+			return 2
+		}
+	} else {
+		r.write(stdout)
+	}
 	if *fail && len(r.findings) > 0 {
 		return 1
 	}

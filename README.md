@@ -167,14 +167,26 @@ These files are real output of failed or mixed runs. Each is refused with exit c
 
 ## Usage
 
-    schedsift [-fail] [-cpus N] FILE
+    schedsift [-json] [-fail] [-cpus N] FILE
     schedsift -version
 
 - `FILE` is a saved log, or `-` for standard input. Lines may have a prefix such as a timestamp, as long as a space comes before `SCHED` or `gc`. Other lines are ignored.
 - `-cpus N`: the program's CPU limit, such as a Kubernetes `limits.cpu` of `2` or `0.5`. Without it, GOMAXPROCS isn't checked.
 - `-fail`: exit 1 when there are findings.
+- `-json` (also `--json`): write one JSON object instead of the text report.
 
 Exit codes: 0 done, 1 with `-fail` when there are findings, 2 when the input can't be trusted. `go run` turns every non-zero exit code into 1, so build the tool if you need to tell them apart.
+
+### JSON output
+
+    schedsift -json -fail examples/traces/threads.txt
+
+`header` lists the input and the parts checked. Each item in `findings` has a
+`title`, an `evidence` list (including line numbers) and `advice`. Read `notes`
+for skipped checks and forced GC cycles. All four lists are arrays, even when
+empty (`[]`). The example writes a report and exits 1 because of `-fail`; without
+that flag it writes the same report and exits 0. Refused input still exits 2
+with a diagnostic on stderr and **nothing** on stdout, not an empty report.
 
 ## What it reports
 

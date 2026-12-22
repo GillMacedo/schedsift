@@ -1,7 +1,9 @@
 # Roadmap
 
+## Available
+- `-json` output for scripts and CI
+
 ## Next
-- A `-json` output for scripts and CI
 - Read Docker's JSON log format (`{"log":"SCHED ...\n"}`) directly
 - Split a log with several processes (restarts) into runs instead of refusing it
 - Per-window findings for long logs, such as "saturated from 10:02 to 10:07"
