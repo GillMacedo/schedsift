@@ -3,6 +3,7 @@ package main
 import (
 	"bytes"
 	"compress/gzip"
+	"encoding/json"
 	"math/rand"
 	"os"
 	"path/filepath"
@@ -116,6 +117,65 @@ func TestFailFlag(t *testing.T) {
 	code, _, _ = runTool(t, nil, "-fail", examples+"threads.txt")
 	if code != 1 {
 		t.Fatalf("with -fail: exit %d, want 1", code)
+	}
+}
+
+func TestJSONReport(t *testing.T) {
+	path := examples + "threads.txt"
+	code, out, errs := runTool(t, nil, "-json", path)
+	if code != 0 || errs != "" {
+		t.Fatalf("exit %d, stderr %q", code, errs)
+	}
+	var got struct {
+		Header   []string
+		Findings []struct {
+			Title    string
+			Evidence []string
+			Advice   string
+		}
+		Notes []string
+	}
+	if err := json.Unmarshal([]byte(out), &got); err != nil {
+		t.Fatal(err)
+	}
+	if len(got.Header) != 2 || got.Header[0] != "schedsift: "+path || !strings.Contains(got.Header[1], "11 SCHED samples") {
+		t.Errorf("unexpected header: %q", got.Header)
+	}
+	if len(got.Findings) != 1 {
+		t.Fatalf("want one finding, got %v", got.Findings)
+	}
+	f := got.Findings[0]
+	if !strings.HasPrefix(f.Title, "OS threads piling up") || len(f.Evidence) != 2 ||
+		!strings.Contains(f.Evidence[0], "(line 11)") || !strings.Contains(f.Advice, "goroutine dump") {
+		t.Errorf("unexpected finding: %+v", f)
+	}
+	if len(got.Notes) != 1 || !strings.Contains(got.Notes[0], "GC not checked") {
+		t.Errorf("unexpected notes: %q", got.Notes)
+	}
+	code, failed, errs := runTool(t, nil, "--json", "-fail", path)
+	if code != 1 || failed != out || errs != "" {
+		t.Fatalf("-fail: want exit 1 and the same JSON, got %d %q %q", code, failed, errs)
+	}
+}
+
+func TestJSONEmptyLists(t *testing.T) {
+	code, out, errs := runTool(t, nil, "-json", "-fail", "-cpus", "4", examples+"serve.txt")
+	if code != 0 || errs != "" {
+		t.Fatalf("exit %d, stderr %q", code, errs)
+	}
+	var got map[string]json.RawMessage
+	if err := json.Unmarshal([]byte(out), &got); err != nil {
+		t.Fatal(err)
+	}
+	if string(got["findings"]) != "[]" || string(got["notes"]) != "[]" {
+		t.Errorf("want empty findings and notes arrays, got %s", out)
+	}
+}
+
+func TestJSONRefusedInput(t *testing.T) {
+	code, out, errs := runTool(t, nil, "-json", "-fail", bad+"cut.txt")
+	if code != 2 || out != "" || !strings.Contains(errs, "nothing was checked") {
+		t.Fatalf("refused input: exit %d, stdout %q, stderr %q", code, out, errs)
 	}
 }
 
