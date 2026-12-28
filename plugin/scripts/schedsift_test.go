@@ -3,6 +3,7 @@ package main
 import (
 	"bytes"
 	"compress/gzip"
+	"encoding/json"
 	"math/rand"
 	"os"
 	"path/filepath"
@@ -176,6 +177,85 @@ func TestFormats(t *testing.T) {
 	analyze(b, 2).write(&bb)
 	if ab.String() != bb.String() {
 		t.Errorf("timestamps changed the report:\n%s\n---\n%s", ab.String(), bb.String())
+	}
+}
+
+// dockerRecords wraps arbitrary chunks of real test traces, preserving
+// record boundaries separately from the original text's line boundaries.
+func dockerRecords(t *testing.T, chunks ...string) []byte {
+	t.Helper()
+	var out bytes.Buffer
+	encoder := json.NewEncoder(&out)
+	for _, chunk := range chunks {
+		err := encoder.Encode(map[string]string{
+			"log": chunk, "stream": "stderr", "time": "2026-12-17T00:00:00Z",
+		})
+		if err != nil {
+			t.Fatal(err)
+		}
+	}
+	return out.Bytes()
+}
+
+func TestDockerJSON(t *testing.T) {
+	plain := read(t, examples+"threads.txt")
+	wrapped := read(t, examples+"threads-docker.jsonl")
+	code, out, errs := runTool(t, plain, "-fail", "-")
+	if code != 1 || errs != "" || !strings.Contains(out, "OS threads piling up") {
+		t.Fatalf("plain trace: exit %d, stdout %q, stderr %q", code, out, errs)
+	}
+	minimal, err := json.Marshal(map[string]string{"log": string(plain)})
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, input := range [][]byte{
+		wrapped,
+		// Minimal records with only a log field also decode.
+		minimal,
+		// A physical Docker record need not be a complete trace line.
+		dockerRecords(t, string(plain[:11]), string(plain[11:])),
+		[]byte(string(plain) + `{"log":"application message"}` + "\n"),
+	} {
+		gotCode, gotOut, gotErrs := runTool(t, input, "-fail", "-")
+		if gotCode != code || gotOut != out || gotErrs != errs {
+			t.Fatalf("Docker trace: exit %d, stdout %q, stderr %q", gotCode, gotOut, gotErrs)
+		}
+	}
+	for _, f := range []string{"serve.txt", "recovered.txt"} {
+		input := dockerRecords(t, string(read(t, examples+f)))
+		code, out, errs := runTool(t, input, "-fail", "-cpus", "4", "-")
+		if code != 0 || errs != "" || !strings.Contains(out, "No findings in the parts that were checked.") {
+			t.Fatalf("%s: exit %d, stdout %q, stderr %q", f, code, out, errs)
+		}
+	}
+}
+
+func TestRefusedDockerJSON(t *testing.T) {
+	plain := read(t, examples+"threads.txt")
+	wrapped := read(t, examples+"threads-docker.jsonl")
+	// Avoid appending into the shared backing array of wrapped.
+	appendRecord := func(record string) []byte { return []byte(string(wrapped) + record) }
+	cases := []struct {
+		name string
+		data []byte
+		want string
+	}{
+		{"crashed run", dockerRecords(t, string(read(t, bad+"crash.txt"))), "program crashed or failed"},
+		{"mixed runs", dockerRecords(t, string(plain), string(plain)), "more than one process"},
+		{"malformed record", appendRecord(`{"log":"cut`), "malformed or mixed Docker JSON log"},
+		{"null log", appendRecord(`{"log":null}` + "\n"), "malformed or mixed Docker JSON log"},
+		{"non-string log", appendRecord(`{"log":42}` + "\n"), "malformed or mixed Docker JSON log"},
+		{"missing log", appendRecord(`{"stream":"stderr"}` + "\n"), "malformed or mixed Docker JSON log"},
+		{"mixed plain after", appendRecord("ordinary text\n"), "malformed or mixed Docker JSON log"},
+		{"mixed plain before", []byte("ordinary text\n" + string(wrapped)), "malformed or mixed Docker JSON log"},
+		{"minimal mixed", []byte(`{"log":"message\n"}` + "\n" + string(plain)), "malformed or mixed Docker JSON log"},
+		{"NUL in decoded text", dockerRecords(t, string(plain)+"\x00"), "not a text log"},
+		{"cut decoded trace", dockerRecords(t, string(plain[:len(plain)-1])), "cut off"},
+	}
+	for _, c := range cases {
+		t.Run(c.name, func(t *testing.T) {
+			mustRefuse(t, writeTemp(t, c.data), c.want)
+		})
 	}
 }
 

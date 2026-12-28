@@ -170,7 +170,7 @@ These files are real output of failed or mixed runs. Each is refused with exit c
     schedsift [-fail] [-cpus N] FILE
     schedsift -version
 
-- `FILE` is a saved log, or `-` for standard input. Lines may have a prefix such as a timestamp, as long as a space comes before `SCHED` or `gc`. Other lines are ignored.
+- `FILE` is a saved log, or `-` for standard input. Lines may have a prefix such as a timestamp, as long as a space comes before `SCHED` or `gc`. Other lines are ignored. Docker json-file logs are also supported: pass a copied newline-delimited JSON log directly. Each record must have a string `log` field; the records are joined as the original text before analysis, and reported line numbers refer to that decoded text. Mixed or malformed JSON records are refused.
 - `-cpus N`: the program's CPU limit, such as a Kubernetes `limits.cpu` of `2` or `0.5`. Without it, GOMAXPROCS isn't checked.
 - `-fail`: exit 1 when there are findings.
 

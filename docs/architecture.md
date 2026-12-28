@@ -18,7 +18,7 @@ The fields are: cycle number, seconds since start, percent of CPU spent in GC si
 
 ## Flow
 
-1. **Read.** One file or standard input. Empty, NUL bytes or invalid UTF-8 are refused.
+1. **Read.** One file or standard input. Empty, NUL bytes or invalid UTF-8 are refused. Docker json-file records are decoded and their string log fields concatenated in order before any further checks. Mixed or malformed records are refused, as is non-text decoded content.
 2. **Failed runs.** `failedRun` looks for a `# import/path` line followed (skipping trace lines) by a compiler error, and, after the last trace line, a goroutine traceback, `fatal error:`, a signal, `exit status N` or `signal: killed`. A traceback with trace lines after it is a recovered panic and is left alone.
 3. **Parse.** Every line is matched for `SCHED` or `gc` after an optional prefix that ends in a space. A matching line that doesn't parse completely is refused, as is a file that ends partway through a trace line or inside a `scheddetail` block that lacks P lines. `SCHED` times must increase and `gc` numbers must go up by one, or the log has several processes or missing lines.
 4. **Analyze.** At least 3 samples or 3 cycles are needed for a part to be checked; if neither part has enough, the input is refused. `schedFindings` and `gcFindings` apply the rules in the README; `docs/decisions/0003-thresholds.md` gives the reasons.
