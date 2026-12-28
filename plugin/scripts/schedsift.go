@@ -10,6 +10,7 @@ package main
 import (
 	"bufio"
 	"bytes"
+	"encoding/json"
 	"errors"
 	"flag"
 	"fmt"
@@ -106,6 +107,58 @@ var (
 	buildErrRe  = regexp.MustCompile(`^\S+\.go:\d+:\d+: `)
 )
 
+// unwrapDockerLog detects newline-delimited Docker JSON log records and
+// reconstructs the original text. Never silently skip an invalid record:
+// losing one could hide a crash or invalidate the trace.
+func unwrapDockerLog(name string, data []byte) ([]byte, error) {
+	if !bytes.Contains(data, []byte("{")) {
+		return data, nil
+	}
+	lines := bytes.Split(data, []byte("\n"))
+	if len(lines[len(lines)-1]) == 0 {
+		lines = lines[:len(lines)-1]
+	}
+	var decoded bytes.Buffer
+	foundLog, dockerEnvelope, startsWithLog := false, false, false
+	firstBad := 0
+	for i, line := range lines {
+		var record map[string]json.RawMessage
+		if bytes.HasPrefix(bytes.TrimSpace(line), []byte("{")) && json.Unmarshal(line, &record) == nil {
+			if raw, ok := record["log"]; ok {
+				foundLog = true
+				startsWithLog = startsWithLog || i == 0
+				// Recognize Docker metadata in a mixed or damaged file. A
+				// lone application JSON message with a log field in an
+				// otherwise plain text trace is not a Docker envelope.
+				_, stream := record["stream"]
+				_, timestamp := record["time"]
+				dockerEnvelope = dockerEnvelope || (stream && timestamp)
+				var log *string
+				if json.Unmarshal(raw, &log) == nil && log != nil {
+					decoded.WriteString(*log)
+					continue
+				}
+			}
+		}
+		if firstBad == 0 {
+			firstBad = i + 1
+		}
+	}
+	if !foundLog || (firstBad != 0 && !dockerEnvelope && !startsWithLog) {
+		return data, nil
+	}
+	if firstBad != 0 {
+		return nil, untrusted("%s: line %d: malformed or mixed Docker JSON log; every record must have a string log field", name, firstBad)
+	}
+	if len(bytes.TrimSpace(decoded.Bytes())) == 0 {
+		return nil, untrusted("%s is empty", name)
+	}
+	if bytes.IndexByte(decoded.Bytes(), 0) >= 0 || !utf8.Valid(decoded.Bytes()) {
+		return nil, untrusted("%s is not a text log", name)
+	}
+	return decoded.Bytes(), nil
+}
+
 // parse reads a log and returns the traces in it, or an errUntrusted.
 func parse(name string, data []byte) (*trace, error) {
 	if len(bytes.TrimSpace(data)) == 0 {
@@ -113,6 +166,11 @@ func parse(name string, data []byte) (*trace, error) {
 	}
 	if bytes.IndexByte(data, 0) >= 0 || !utf8.Valid(data) {
 		return nil, untrusted("%s is not a text log", name)
+	}
+	var err error
+	data, err = unwrapDockerLog(name, data)
+	if err != nil {
+		return nil, err
 	}
 	t := &trace{name: name}
 	lines := strings.Split(string(data), "\n")

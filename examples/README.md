@@ -6,6 +6,7 @@
 
 - `cpu.txt`: `-mode cpu`. `cpu-gomaxprocs4.txt`: the same with `GOMAXPROCS=4`.
 - `threads.txt`: `-mode threads`.
+- `threads-docker.jsonl`: the real `threads.txt` trace wrapped in Docker json-file records with synthetic timestamps. Regenerate it from the repository root with `python3 scripts/wrap-docker-log.py examples/traces/threads.txt > examples/traces/threads-docker.jsonl`.
 - `grow.txt`: `-mode grow`, 8 seconds.
 - `cache-limit.txt`: `-mode cache` with `GOMEMLIMIT=150MiB`.
 - `serve.txt`: `-mode serve` with `GOMAXPROCS=4`, 10 seconds. `recovered.txt`: `-mode recovered` with `GOMAXPROCS=4`.
